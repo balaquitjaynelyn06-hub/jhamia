@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter III: Software</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #1a365d;
+        }
+        h1 {
+            border-bottom: 2px solid #1a365d;
+            padding-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f8fafc;
+            border-left: 4px solid #2b6cb0;
+        }
+        .objective-box {
+            background-color: #edf2f7;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        ul {
+            margin-top: 5px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .examples {
+            font-style: italic;
+            color: #4a5568;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CHAPTER III: SOFTWARE</h1>
+
+    <p>Software is a set of instructions, data, or programs used to operate computers and perform specific tasks. It is broadly categorized into three main types.</p>
+
+    <div class="section">
+        <h2>1. System Software</h2>
+        <p>System software manages computer hardware and provides a platform for running application software. It includes:</p>
+        <ul>
+            <li>
+                <strong>Operating Systems (OS):</strong> The primary software that boots a computer and manages resources like memory, CPU, and storage. 
+                <br><span class="examples">Examples: Windows, macOS, Linux, Android.</span>
+            </li>
+            <li>
+                <strong>Device Drivers:</strong> Programs that allow the OS to communicate with hardware devices such as printers, scanners, and graphics cards.
+            </li>
+            <li>
+                <strong>Language Processors:</strong> Convert high-level programming languages (like Java, C++, Python) into machine-readable code.
+            </li>
+            <li>
+                <strong>Firmware:</strong> Embedded software that controls hardware functions, often found in devices like routers or cameras.
+            </li>
+        </ul>
+
+        <h3>Role of System Software</h3>
+        <ul>
+            <li>Manages Hardware Resources</li>
+            <li>Provides a Platform for Application Software</li>
+            <li>Ensures System Security and Stability</li>
+            <li>Optimizes Performance</li>
+            <li>Coordinates all System Operations</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>2. Application Software</h2>
+        <p>Application software is designed for end-users to perform specific tasks. Common types include:</p>
+        <ul>
+            <li>
+                <strong>Desktop Applications:</strong> Programs installed on a computer.
+                <br><span class="examples">Examples: Microsoft Word, Excel, Adobe Photoshop.</span>
+            </li>
+            <li>
+                <strong>Mobile Applications:</strong> Apps for smartphones and tablets.
+                <br><span class="examples">Examples: Instagram, WhatsApp, MyFitnessPal.</span>
+            </li>
+            <li>
+                <strong>Web Applications:</strong> Software accessed via web browsers.
+                <br><span class="examples">Examples: Google Docs, Online Banking Platforms.</span>
+            </li>
+            <li>
+                <strong>Enterprise Software:</strong> Supports large organizations with operations like accounting, Customer Relationship Management (CRM), or Enterprise Resource Planning (ERP).
+                <br><span class="examples">Examples: Salesforce, SAP.</span>
+            </li>
+            <li>
+                <strong>Cloud-Based Software (SaaS):</strong> Accessible over the internet, offering collaboration and scalability without local installation.
+                <br><span class="examples">Examples: Google Workspace, Microsoft 365, Slack.</span>
+            </li>
+        </ul>
+
+        <h3>Benefits of Application Software</h3>
+        <ul>
+            <li>Helps users perform specific tasks efficiently</li>
+            <li>Improves productivity and accuracy</li>
+            <li>Facilitates communication and collaboration</li>
+            <li>Supports business growth and decision-making</li>
+            <li>Enables access anytime, anywhere (especially SaaS)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. Specialized Software</h2>
+        <p>Specialized software serves specific industries or advanced functions.</p>
+        <ul>
+            <li>
+                <strong>Programming Software:</strong> Tools like compilers, interpreters, and IDEs that help developers write and test code.
+                <br><span class="examples">Examples: VS Code, IntelliJ IDEA, Code::Blocks.</span>
+            </li>
+            <li>
+                <strong>Database Management Systems (DBMS):</strong> Software for storing, managing, and retrieving data.
+                <br><span class="examples">Examples: MySQL, Oracle.</span>
+            </li>
+            <li>
+                <strong>Embedded Systems
